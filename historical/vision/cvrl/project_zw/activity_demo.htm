@@ -1,0 +1,166 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>Dismount Detection</title>
+<style>
+<!--
+div.Section1
+	{page:Section1;}
+ p.MsoNormal
+	{mso-style-parent:"";
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman";
+	margin-left:0in; margin-right:0in; margin-top:0in}
+span.GramE
+	{}
+span.SpellE
+	{}
+-->
+</style>
+</head>
+
+<body style="background-attachment: fixed">
+
+<div class="Section1">
+	<p class="MsoNormal" style="text-align: center" align="center"><b>
+	<font size="6" color="#0000FF">Dismount Detection, Tracking, and Activity 
+	Understanding</font></b></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">&nbsp;</span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">Homeland security and military applications 
+	such as urban area surveillance (UAS) require multiple-sensors to locate, 
+	detect, and identify dismounts and deduce adversary intents. UAS is a 
+	coupled two-level problem: dismount detection and tracking (lower-level) and 
+	dismount intent inference (high level).&nbsp; For dismount detection and 
+	tracking, we have developed a new context-based technique for robust 
+	detection and tracking multiple targets (including vehicles and people) from 
+	distance.&nbsp; The tracker can track objects under partial occlusion, complex 
+	background with clutters, and under variable illumination conditions (IR and 
+	Visible lights).&nbsp;&nbsp;&nbsp; </span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">&nbsp;</span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">For dismount activity understanding, </span>
+	<span style="font-size: 16pt">we propose to use the Mixed Probabilistic 
+	Networks (MPNs).&nbsp; A MPN is a mixed graph consisting of both directed and 
+	undirected links.&nbsp; MPNs, therefore, represent an extension to the directed 
+	graphical models such as Bayesian Networks and HMM as well as to the 
+	undirected graphical models such as Markov Random Fields.&nbsp;&nbsp; Like other 
+	probabilistic graphical models, a MPN represents a joint probability 
+	distribution among a set of variables. In a MPN, nodes denote random
+	<span class="GramE">variables,</span> the links among nodes represent the 
+	spatial and temporal dependencies among the variables, and the model follows 
+	local Markov condition. </span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt"><br>
+	We propose a hierarchical framework based on
+	<span class="SpellE">MPNs</span> to model activities, the related actions, 
+	and the image observations as well as their relationships.&nbsp; Besides being 
+	able to capture both causal and non-casual relationships, the framework also 
+	allows events from different activities to be shared and reused. In 
+	addition, we propose to develop advanced machine learning methods to 
+	automatically learn both the model structure and parameters.&nbsp; These will set 
+	our approach significantly apart from the current approaches in activity 
+  modeling and recognition.<br><br></span><span style="font-size: 16pt">Our research so far has produced software and 
+	algorithms that can recognize from low resolution image sequences simple 
+	individual actions including walking, running, <span class="GramE">standing</span>, 
+	throwing things, jumping, bending down, getting off cars and getting on 
+	cars.&nbsp; Our next step is to implement the proposed MPN models to recognize 
+  more complex high level activities. </span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">&nbsp;</span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">Below are video demos of some of these algorithms:<br><br></span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<b><font size="5">1. Activity recognition results on CAVIER 
+	dataset</font></b></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">The basic activities 
+	include &quot;walking&quot;, &quot;resting&quot;, &quot;meeting together&quot;, &quot;leaving bag&quot; and 
+	&quot;browsing&quot;. Here, we give example of activity &quot;leaving bag&quot; </span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+<!--&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; browsing&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;--></span></p>
+    <p>
+		<video width="480" controls>
+		  <source src="LeavingBag.mp4" type="video/mp4">
+		  Your browser does not support HTML5 video.
+		</video>
+	</p> 
+    <!--
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	&nbsp;
+	<a href="https://sites.ecse.rpi.edu/~cvrl/Demos/Walking.avi">	</a>&nbsp;
+	<a href="../Demos/LeavingBag.avi">
+	<img border="0" src="activity_demo_files/cavier_leavingbag.bmp" width="265" height="200"></a>
+	<span style="font-size: 16pt">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</span><a href="https://sites.ecse.rpi.edu/~cvrl/Demos/Browse.avi">
+	<img border="0" src="activity_demo_files/cavier_browsing.bmp" width="265" height="200"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	<a href="https://sites.ecse.rpi.edu/~cvrl/Demos/Rest.avi">	</a></p> -->
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<b><font size="5">
+    <br>2. Activity recognition results on ISL-Activity 
+	dataset</font></b></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">The basic activities of ISL-Activity 
+	dataset include &quot;walking&quot;, &quot;running&quot;, &quot;get off car&quot;, &quot;enter car&quot;, &quot;bend&quot;, 
+	&quot;look around&quot; and &quot;throw&quot;.&nbsp; Bellowing are the 
+	activity recognition result on the testing activity video. </span></p>
+
+	<!--<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	<span style="font-size: 16pt">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	<a href="../Demos/parking1.avi">	</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;
+	<a href="../Demos/parking2.avi">	</a><a href="../Demos/parking1.avi"><img border="0" src="activity_demo_files/isl_demo1.bmp" width="389" height="263"></a></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">	</p>-->
+    <p>
+		<video width="480" controls>
+  		<source src="parking1.mp4" type="video/mp4">
+  		Your browser does not support HTML5 video.
+		</video>
+	</p><br>
+    
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">  <br><span style="font-size: 16pt">The following demo shows 
+	  different stages of the activity recognition process, including motion detection, 
+	  object tracking and recognition.</span></p>
+      <p>
+		<video width="480" controls>
+  		<source src="parking_quad.mp4" type="video/mp4">
+  		Your browser does not support HTML5 video.
+		</video>
+	</p>
+      <!--
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="../Demos/parking_quad.avi"><img border="0" src="activity_demo_files/isl_demo.png" width="442" height="304"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	<a href="../Demos/parking_quad.avi">	</a></p>
+	<p class="MsoNormal" style="text-justify: inter-ideograph; text-align: justify">
+	</p>
+    
+    
+    </div>-->
+
+<br><br><br>
+
+
+</body>
+
+</html>
