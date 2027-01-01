@@ -1,0 +1,96 @@
+<head>
+	<title>MoDem</title>
+	<meta property="og:title" content="MoDem">
+	<meta property="og:description" content="Accelerating Visual Model-Based Reinforcement Learning with Demonstrations">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<div class="header" id="top">
+	<h1><span style="font-weight: bolder; color: #c03d3e;"></span> Uncertainty-Based Spatial-Temporal Attention for Online Action Detection</h1>
+	<table class="authors">
+		<tbody>
+			<tr>
+				<td>
+					<h4>
+						<a href="http://www.guohongji.com/index.html" class="nobreak">Hongji Guo</a>,&ensp;
+						<a href="https://zhou-ren.github.io/index.html" class="nobreak">Zhou Ren</a>,&ensp;
+						<a href="https://scholar.google.com/citations?user=s_8zWpgAAAAJ&hl=en" class="nobreak">Yi Wu</a>,&ensp;
+						<a href="https://scholar.google.com/citations?user=7SgUlggAAAAJ&hl=en" class="nobreak">Gang Hua</a>,&ensp;
+						<a href="https://sites.ecse.rpi.edu/~qji/" class="nobreak">Qiang Ji</a><br/><br/>
+						<span class="authors-affiliation">Rensselaer Polytechnic Institute,&emsp; Wormpex AI Research</span><br/>
+					</h4>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+	<div class="links">
+		<a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136640068.pdf" class="btn"><i class="fa">&#xf1c1;</i>&ensp;Paper</a>&emsp;
+	</div>
+</div>
+<div class="content">
+	<div class="figure" style="height: 384px; background-image: url(oad-framework.png);"></div>
+	<div style="margin: auto; margin-top: -24px;">
+		<p>
+			<span class="bold">Overall framework.</span>Firstly, feature vectors are constructed by concatenating the appearance features and motion features. Then we estimate the uncertainty based on the input and use the quantified uncertainty to generate the spatial-temporal attention. Finally, the prediction is made by dynamically combining both the deterministic model and probabilistic model, whose inputs are original features and attention-weighted features respectively.
+
+		</p>
+	</div>
+	<div class="hr"></div>
+	<div>
+		<h2>Abstract</h2>
+		<p class="abstract">
+			Online action detection aims at detecting the ongoing action in a streaming video. In this paper, we proposed an uncertainty-based spatial-temporal attention for online action detection. By explicitly modeling the distribution of model parameters, we extend the baseline models in a probabilistic manner. Then we quantify the predictive uncertainty and use it to generate spatial-temporal attention that focus on large mutual information regions and frames. For inference, we introduce a twostream framework that combines the baseline model and the probabilistic model based on the input uncertainty. We validate the effectiveness of our method on three benchmark datasets: THUMOS-14, TVSeries, and HDD. Furthermore, we demonstrate that our method generalizes better under different views and occlusions, and is more robust when training with small-scale data.
+		</p>
+	</div>
+	<div class="hr"></div>
+	<div>
+		<h2>Results</h2>
+		<div class="figure" style="height: 384px; background-image: url(oad-result.png);"></div>
+		<div class="figure-caption" style="margin-top: -16px;">
+			<p>
+				We evaluted our proposed UGPT on three benchmark datasets: THUMOS-14, TVSeries, and HDD. We obtained consistant improvement over baseline methods.
+			</p>
+		</div>
+		<div class="figure-caption">
+			
+		
+		</div>
+	</div><div class="hr"></div>
+	<div>
+		<h2>Method</h2>
+		<div class="figure-caption">
+			<p>
+				To jointly model the spatial and temporal attention, we combine them to formulate a unified spatial-temporal attention using Eq. (2). The samples generated from the same input are used to estimate the predictive uncertainty for both spatial and temporal attention simultaneously. In this way, the spatial and temporal attention can be generated with the same estimated uncertainty, which is more computationally efficient. The training procedure is summarized as Algorithm 1.
+			</p>
+			<p>
+				By explicitly modeling the distributions of model parameters, our probabilistic architecture can well capture the stochasticity of the data and model. On the other hand, deterministic methods directly generate the attention from the input feature. The network for attention generation needs to be trained well with enough data. Thus, the uncertainty-based model should have better generalization ability and more robustness than the deterministic methods. To demonstrate our propositions, we perform the generalization experiments and insufficient data experiments.
+			</p>
+		</div>
+		<div class="figure" style="height: 256px; background-image: url(oad-method.png);"></div>
+	</div>
+	<div class="hr"></div>
+	<div style="padding-bottom: 64px; text-align: center;">
+		<h2>Citation</h2>
+		<p>
+			If our work helps your research, please consider citing the paper as follows:
+		</p>
+		<div id="bibtex-text" class="bibtexsection" onClick="window.getSelection().selectAllChildren(document.getElementById('bibtex-text'));">
+@inproceedings{guo2022uncertainty,
+  title={Uncertainty-Based Spatial-Temporal Attention for Online Action Detection},
+  author={Guo, Hongji and Ren, Zhou and Wu, Yi and Hua, Gang and Ji, Qiang},
+  booktitle={European Conference on Computer Vision},
+  pages={69--86},
+  year={2022},
+  organization={Springer}
+}
+
+</div>
+	</div>
+	<div>
+		<span>Correspondence to <a href="https://nicklashansen.github.io">Nicklas Hansen</a>. Website based on <a href="https://nicklashansen.github.io/td-mpc">TD-MPC</a> and <a href="https://nerfies.github.io">Nerfies</a>.</span>
+	</div>
+</div>
+<footer>
+<a href="#top" class="bold">To top &UpArrow;</a>
+</footer>

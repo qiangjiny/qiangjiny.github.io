@@ -1,0 +1,248 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-121802070-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-121802070-1');
+</script>
+<meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
+<style type="text/css">
+a {
+color: #000080;
+text-decoration:none;
+}
+
+a:focus, a:hover {
+color: #000080;
+text-decoration:underline;
+}
+
+a.hover
+{
+    text-decoration: none;
+}
+
+a.hover:hover
+ {
+    text-decoration: underline;
+ }
+
+.bibtab { margin-left: 1em; 
+	text-indent: -1em;
+}
+
+body,td,th {
+	font-family: Lora;
+	font-size: 28px;
+	font-weight: 400;
+}
+
+hr { 
+    display: block;
+    margin-bottom: 0.5em;
+    margin-top: -0.5em;
+    margin-left: auto;
+    margin-right: auto;
+    border-width: 2px;
+}
+
+.un {
+	font-family: Italian;
+	font-size: 42px;
+	text-align: center;
+	font-weight:800;
+}
+
+strong {
+	font-family: Lora;
+	font-size: 18px;
+	font-weight: 800
+}
+heading {
+	font-family: Lora;
+	color: #970024; /*#EB6400;*/
+	font-size: 42px;
+	font-weight: bold;
+}
+heading2 {
+	font-family: Lora;
+	color: #970024; /*#EB6400;*/
+	font-size: 32px;
+	font-weight: bold;
+}
+
+</style>
+    <!-- Custom Fonts -->
+    <link href="https://sites.ecse.rpi.edu/~cvrl/HumanActionActivity/3Dpose_Yufei/vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
+<link rel="icon" type="image/png" href="https://sites.ecse.rpi.edu/~cvrl/HumanActionActivity/3Dpose_Yufei/seal_icon.png">
+<link href="https://sites.ecse.rpi.edu/~cvrl/HumanActionActivity/3Dpose_Yufei/css/styles.css" rel="stylesheet">
+<title>Model-based 3D body pose estimation from a single image</title>
+<meta http-equiv="Content-Type" content="text/html; charset=us-ascii">
+<link href='https://fonts.googleapis.com/css?family=Titillium+Web:400,600,400italic,600italic,300,300italic' rel='stylesheet' type='text/css'>
+
+</head>
+
+<body>
+
+<style>
+a.myclass {
+    color:#EE7F2D;
+    text-decoration: underline
+}
+</style>
+
+<div id="Banner">
+    <div height="80" id="header" style="background-color:#FFFFFF; color: #FFFFFF">
+      <center>
+        <table width="1100" height="500" border="0">
+      	<tr>
+		<td halign="center">
+			<p class=un>Model-based 3D body pose estimation from a single image</p> 
+			<center><a href="https://www.ecse.rpi.edu/~cvrl/">Intelligent Systems Laboratory (ISL)</a><center><br>
+			<hr>
+		</td>
+		</tr>
+        </table>
+      </center>
+    </div>
+</div>
+
+<div id="main" style="padding-bottom:1em; padding-top: 0em; width: 70em; max-width: 70em; margin-left: auto; margin-right: auto;">
+<heading>Introduction</heading>
+<p>
+3D body pose estimation from a single image focus on recovering 3D human body pose from a single RGB image. Current works are mostly data-driven as shown in Figure 1. Data-driven methods, however, require large amount of data annotation and cannot generalize well to new environments.  
+</p>
+<br>
+<center><img src="datadriven.png" style="width: 50%;"/></center>
+<br>
+<p>
+To overcome these limitations, we propose a hybrid approach as shown in Figure 2, where we combine data with prior knowledge extracted from different sources to achieve efficient, robust, and generalizable 3D body pose estimation.  
+</p>
+<br>
+<center><img src="modelbased.png" style="width: 85%;"/></center>
+<br>
+</div>
+
+<div id="main" style="padding-bottom:1em; padding-top: 0em; width: 70em; max-width: 70em; margin-left: auto; margin-right: auto;">
+<heading>Our current proposed model</heading> <br>
+<p>
+An overview of our proposed model is shown below, 
+</p>
+<br>
+<center><img src="archi.png" style="width: 90%;"/></center>
+<br>
+<p>
+The proposed model takes as input a human body image and output 3D body deformable model and camera parameters.
+</p>
+<heading2>Body representation</heading2> <br>
+<p>
+ We use SMPL [2], a deformable mesh model with 6890 vertices, to represent 3D human body as shown in Figure 5a. SMPL has 69 pose parameters to describe the 23 relative body joints rotation plus one global rotation, and 10 shape parameters to characterize the variation of body height, body proportion, and weight, respectively.  
+</p>
+<br>
+<center><img src="bodymodel.png" style="width: 60%;"/></center>
+<br>
+<p>
+The 3D position of body joints is linear combination of the vertices position. Meanwhile, the dense mesh model allows us to build the correspondences between image and body surface landmarks as shown in Figure 5b. 
+</p>
+<br>
+<center><img src="dense.png" style="width: 60%;"/></center>
+<br>
+<p>
+Describe the body surface landmarks with UV coordinate. Annotate the UV coordinate of the visible body image pixels. Like body joints, image position of body surface landmarks can be predicted through predicting UV coordinates of the visible image pixels. The mapping is shown above.  
+</p>
+<heading2>Generic body pose constraints</heading2> <br>
+<p>
+Besides using smpl parameters as direct supervision, we can further train the deep learning model by minimizing the reprojection error of 2D body joints and dense body surface landmarks, which has rich and diversify annotations. Meanwhile, we leverage the generic human body constraints to regularize the training and avoid unrealistic estimation. 
+</p>
+<p>
+The summarized constraints are listed below
+<ul>
+  <li>Anatomy constraint</li>
+  Human body is symmetric and have similar body proportion
+  <li>Biomechanics constraint</li>
+  Human body joints have different Degree of Freedoms (DOFs), and different joint angle limits as shown below. 
+  <br>
+  <center><img src="bio.png" style="width: 50%;"/></center>
+  <br>
+  <li>Physical constraint</li>
+  Different body parts can not penetrate into each other. Example penetration is shown above.
+  <li>Geometric constraint</li>
+  Human torso can be considered as an rigid part, where the joints form special geometric structure, e.g. collinear and coplanar. Unique 3D solution can be calculated given the projection position, body parts length, and camera information under full perspective projection. Moreover, the ratio of projected and real bone length, projected body parts area and real body parts surface area embody the relative depth, view point information. An illustration is shown below.
+  <br>
+  <center><img src="geo.png" style="width: 45%;"/></center>
+  <br>
+</ul>
+</p>
+<heading2>Constraints formulation</heading2> <br>
+<p>
+During the training, the summarized constraints as formulated
+</p>
+<br>  
+<center><img src="fomu.png" style="width: 50%;"/></center>
+<br>
+<p>
+The penetration loss is realized by first detecting triangle colliding, and then penenalizing the colliding triangle pairs.
+</p>
+</div>
+
+<div id="main" style="padding-bottom:1em; padding-top: 0em; width: 80em; max-width: 70em; margin-left: auto; margin-right: auto;">
+<heading>Our previous work</heading>
+<p>
+We proposed a method to solve upper body pose estimation and tracking by exploiting generic body pose constraints [1]. We use a Bayesian Network (BN) to represent the body pose as shown in Figure 3. 
+</p>
+<br>
+<center><img src="bn.png" style="width: 60%;"/></center>
+<br>
+<p>
+The joints' degree of freedems, and the dependency between different joint are directly captured by number of nodes and the link between them. For joint angle limits and non-penetration constraints, the constraints that can not be directly imposed in the structure, we embed the constraints by learning from generated pseudo-data. 
+</p>
+</div>
+
+<div id="main" style="padding-bottom:1em; padding-top: 0em; width: 80em; max-width: 70em; margin-left: auto; margin-right: auto;">
+<heading>Demo</heading> <br>
+<p><heading2>Baseline</heading2> </p>
+<p>
+A SOTA model from [3], 
+</p>
+<br>  
+<center>
+<iframe src="https://player.vimeo.com/video/469587870" width="1960" height="720" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+</center>
+<br>  
+
+<heading>Demo</heading> <br>
+<p><heading2>Baseline</heading2> </p>
+<p>
+A real-time demo from our proprosed method, 
+</p>
+<br>  
+<center>
+<iframe src="https://www.youtube.com/embed/UswZElQQCIs" width="1280" height="960" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+</center>
+<br> 
+
+
+
+<div id="main" style="padding-bottom:1em; padding-top: 0em; width: 80em; max-width: 70em; margin-left: auto; margin-right: auto;">
+<heading>References</heading>
+<p>
+[1] Data-Free Prior Model for Upper Body Pose Estimation and Tracking
+</p>
+<p>
+[2] SMPL: A Skinned Multi-Person Linear Model
+</p>
+<p>
+[3] OpenPose: Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields
+</p>
+<p>
+[4] Coherent Reconstruction of Multiple Humans from a Single Image
+</p>
+</div>

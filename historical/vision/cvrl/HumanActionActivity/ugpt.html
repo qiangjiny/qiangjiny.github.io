@@ -1,0 +1,95 @@
+<head>
+	<title>MoDem</title>
+	<meta property="og:title" content="MoDem">
+	<meta property="og:description" content="Accelerating Visual Model-Based Reinforcement Learning with Demonstrations">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<div class="header" id="top">
+	<h1><span style="font-weight: bolder; color: #c03d3e;"></span> Uncertainty-Guided Probabilistic Transformer for Complex Action Recognition</h1>
+	<table class="authors">
+		<tbody>
+			<tr>
+				<td>
+					<h4>
+						<a href="http://www.guohongji.com/index.html" class="nobreak">Hongji Guo</a>,&ensp;
+						<a href="https://hanjingwang.georgetown.domains/Hello.html" class="nobreak">Hanjing Wang</a>,&ensp;
+						<a href="https://sites.ecse.rpi.edu/~qji/" class="nobreak">Qiang Ji</a><br/><br/>
+						<span class="authors-affiliation">Rensselaer Polytechnic Institute</span><br/>
+					</h4>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+	<div class="links">
+		<a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Guo_Uncertainty-Guided_Probabilistic_Transformer_for_Complex_Action_Recognition_CVPR_2022_paper.pdf" class="btn"><i class="fa">&#xf1c1;</i>&ensp;Paper</a>&emsp;
+	</div>
+</div>
+<div class="content">
+	<div class="figure" style="height: 384px; background-image: url(ugpt.png);"></div>
+	<div style="margin: auto; margin-top: -24px;">
+		<p>
+			<span class="bold">Framework of Uncertainty-Guided Probabilistic Transformer (UGPT).</span>The input of our model is a video (sequence).
+Firstly, an atomic action localization module gives a coarse temporal segmentation of atomic actions. Then a CNN-based backbone is used
+to extract features for each segment. After adding the positional encoding, the extracted features are fed into the UGPT. Different from
+deterministic setting, the attentions of our probabilistic Transformer are sampled from Gaussian distributions with a NLL loss. The output
+embeddigns of the Transformer are used to perform the classification and estimate the epistemic uncertainty, which is further utizlied to
+guide both the training and the inference.
+
+		</p>
+	</div>
+	<div class="hr"></div>
+	<div>
+		<h2>Abstract</h2>
+		<p class="abstract">
+			A complex action consists of a sequence of atomic actions that interact with each other over a relatively long period of time. This paper introduces a  probabilistic model  named Uncertainty-Guided Probabilistic Transformer (UGPT) for complex action recognition.  The self-attention mechanism of a Transformer is used to capture the complex and long-term dynamics of the complex actions.  By explicitly modeling the distribution of the attention scores, we extend the deterministic Transformer to a probabilistic Transformer  in order to quantify the uncertainty of the prediction. The model prediction uncertainty is used to improve both training and inference. Specifically, we propose a novel training strategy by introducing a majority model and a minority model based on the epistemic uncertainty. During the inference, the prediction is jointly made by both models through a dynamic fusion strategy. Our method is validated on the benchmark datasets, including Breakfast Actions, MultiTHUMOS, and Charades. The experiment results show that our model achieves the state-of-the-art performance under both sufficient and insufficient data.
+		</p>
+	</div>
+	<div class="hr"></div>
+	<div>
+		<h2>Results</h2>
+		<div class="figure" style="height: 384px; background-image: url(result.png);"></div>
+		<div class="figure-caption" style="margin-top: -16px;">
+			<p>
+				We evaluted our proposed UGPT on three benchmark datasets: Breakfast Action, MultiTHUMOS, and Charades. Our method achieves state-of-the-art performance for complex action recognition.
+			</p>
+		</div>
+		<div class="figure-caption">
+			
+		
+		</div>
+	</div><div class="hr"></div>
+	<div>
+		<h2>Method</h2>
+		<div class="figure-caption">
+			<p>
+				The input of our model is a video (sequence). Firstly, an atomic action localization module is applied to provide a coarse temporal localization of the Then, we extract features for each segment by a CNN-based backboneatomic actions. These features are used as a token for an atomic action and is fed to the Transformer. To keep the sequential order information, the positional encoding computed by Eq. (1) is added to input tokens. After the positional encoding, the new tokens are fed to our probabilistic Transformer and output high-level embeddings. Then, the output embeddings go through a linear classifier to output probability vectors for classification. The probability vectors are fed into an uncertainty quantification module to generate the epistemic uncertainty (defined in Sec. 3.2.3) for each input. We train two models separately using two different uncertainty weighted loss functions. One model assigns larger weight to low-uncertainty data to emphasize majority of the data, which refers as “majority model”. The other assigns larger weights to high-uncertainty data to emphasize minority of the data, which refers as “minority model”. In the end, we combine the two models dynamically to make the final prediction.
+			</p>
+		</div>
+		<div class="figure" style="height: 256px; background-image: url(method.png);"></div>
+	</div>
+	<div class="hr"></div>
+	<div style="padding-bottom: 64px; text-align: center;">
+		<h2>Citation</h2>
+		<p>
+			If our work helps your research, please consider citing the paper as follows:
+		</p>
+		<div id="bibtex-text" class="bibtexsection" onClick="window.getSelection().selectAllChildren(document.getElementById('bibtex-text'));">
+@inproceedings{guo2022uncertainty,
+  title={Uncertainty-Guided Probabilistic Transformer for Complex Action Recognition},
+  author={Guo, Hongji and Wang, Hanjing and Ji, Qiang},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  pages={20052--20061},
+  year={2022}
+}
+
+</div>
+	</div>
+	<div>
+		<span>Correspondence to <a href="https://nicklashansen.github.io">Nicklas Hansen</a>. Website based on <a href="https://nicklashansen.github.io/td-mpc">TD-MPC</a> and <a href="https://nerfies.github.io">Nerfies</a>.</span>
+	</div>
+</div>
+<footer>
+<a href="#top" class="bold">To top &UpArrow;</a>
+</footer>

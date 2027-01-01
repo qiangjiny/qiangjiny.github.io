@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<!-- saved from url=(0061)https://www.ecse.rpi.edu/~cvrl/project_zw/activity_index.html -->
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Intelligent Systems Lab</title>
+<link rel="stylesheet" type="text/css" href="../style.css" media="all">
+</head>
+<body>
+	<div id="header">
+			<div id="logo">
+				<a href="../../../../research-vision.html"><img src="Intelligent%20Systems%20Lab_files/lablogo.jpg" alt=""></a>		
+			</div>		
+			<ul>
+				<li><a href="../../../../research-vision.html"><span>home</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/people_zw.html"><span>People</span></a></li>
+				<li class="selected"><a href="../../../../research-vision.html"><span>Research</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/database_zw.html"><span>Database</span></a></li>
+				<li><a href="../../../../publications.html"><span>Publications</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/Demo/demo1.htm"><span>Demos</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/course_zw.html"><span>Courses</span></a></li>
+                <li><a href="https://sites.ecse.rpi.edu/~cvrl/code_zw.html.pdf"><span>code</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/contact_zw.html"><span>contact us</span></a></li>
+			</ul>
+	</div>
+	<div id="body">
+		<div class="about">
+			<h1>Human Gesture, Action, and Activity Recognition</h1>
+			<div>
+				<p><a href="../../../../research-vision.html"><font size="+1">Back to Research Mainpage</font></a></p>
+			</div>
+			<div>
+				<h2><font size="+1">1. Introduction</font></h2>
+				<p>
+The Intelligent Systems Laboratory at RPI has long performed research related to human gesture, action, and activity recognition. Specifically, we have performed research in human body detection and tracking, 2D/3D body pose estimation, body landmark/part detection and tracking, body gesture recognition, human event and complex activity recognition. These efforts have been supported by different governmental agencies  including DARPA, ARO, ONR, AFOSR, DOT, and NSF.</p>
+</h2> </div>
+
+
+			<div>
+				<h2><font size="+1">2. Our work</font></h2>
+                                <h3><font size="+1">2.1 Human action recognition, Localization, and Synthsis </font></h3>
+
+				<br> </br>
+
+
+				<table class="imgtable"><tbody><tr><td>
+ 				<img src="skeleton_spie.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+      				<td align="left"><b><style="font-size:180%">
+        				<a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136640068.pdf" style="text-decoration: none">Skeleton-based human action recognition with a physics-augmented encoder-decoder network</a></style="font-size:80%"></b> <br><font size="-1">Hongji Guo, Alexander Aved, Coller Roller, Erika Ardiles-Cruz, Qiang Ji</font><br>
+  				<i><font size="-1">SPIE DCS 2023</font></i><br>
+  				<i><font size="-1">In this work, we propose a physics-augmented encoder and decoder model that produces physically plausible geometric features for human action recognition. Specifically, given the input skeleton sequence, the encoder performs a spatiotemporal graph convolution to produce spatiotemporal features for both predicting human actions and estimating the generalized positions and forces of body joints. The decoder, implemented as an ODE solver, takes the joint forces and solves the Euler-Lagrangian equation to reconstruct the skeletons in the next frame. By training the model to simultaneously minimize the action classification and the 3D skeleton reconstruction errors, the encoder is ensured to produce features that are consistent with both body skeletons and the underlying body dynamics as well as being discriminative. The physics-augmented spatiotemporal features are used for human action classification.</font></i><br>
+ 				</td></tr></tbody></table>
+ 				<br> </br>
+
+				<table class="imgtable"><tbody><tr><td>
+ 				<img src="localization_3.png" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+      				<td align="left"><b><style="font-size:180%">
+        				<a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136640068.pdf" style="text-decoration: none">Uncertainty-Based Spatial-Temporal Attention for Online Action Detection</a></style="font-size:80%"></b> <br><font size="-1">Hongji Guo, Zhou Ren, Yi Wu, Gang Hua, and Qiang Ji</font><br>
+  				<i><font size="-1">ECCV 2022</font></i><br>
+  				<a href="oad.html">[Project Page]</a><br>
+  				<i><font size="-1">Online action detection aims at detecting the ongoing action in a streaming video. In this paper, we proposed an uncertainty-based spatial-temporal attention for online action detection. By explicitly modeling the distribution of model parameters, we extend the baseline models in a probabilistic manner. Then we quantify the predictive uncertainty and use it to generate spatial-temporal attention that focus on large mutual information regions and frames. For inference, we introduce a twostream framework that combines the baseline model and the probabilistic model based on the input uncertainty</font></i><br>
+ 				</td></tr></tbody></table>
+ 				<br> </br>
+
+
+ 				<table class="imgtable"><tbody><tr><td>
+ 					<img src="dynamic_1.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+      					<td align="left"><b><style="font-size:180%">
+        					<a href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhao_Bayesian_Adversarial_Human_Motion_Synthesis_CVPR_2020_paper.pdf" style="text-decoration: none">Bayesian Adversarial Human Motion Synthesis</a></style="font-size:80%"></b> <br><font size="-1">Rui Zhao, Hui Su, and Qiang Ji</font><br>
+  						<i><font size="-1">CVPR 2020</font></i><br>
+  						<i><font size="-1">We proposed a generative probabilistic model for human motion synthesis. It has a hierarchy of three layers. At the bottom layer, we utilize Hidden semi-Markov Model(HSMM), which explicitly models the spatial pose, temporal transition and speed variations in motion sequences. At the middle layer, HSMM parameters are treated as random variables which are allowed to vary across data instances in order to capture large intra- and inter-class variations. At the top layer, hyperparameters define the prior distributions of parameters, preventing the model from overfitting. </font></i><br>
+ 				</td></tr></tbody></table>
+ 				<br> </br>
+
+ 				<table class="imgtable"><tbody><tr><td>
+ 					<img src="skeleton.PNG" alt="Rotate-and-Renders" width="430">&nbsp;</td>
+      					<td align="left"><b><style="font-size:180%">
+        					<a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Zhao_Bayesian_Graph_Convolution_LSTM_for_Skeleton_Based_Action_Recognition_ICCV_2019_paper.pdf" style="text-decoration: none">Bayesian Graph Convolution LSTM for Skeleton Based Action Recognition</a></style="font-size:80%"></b> <br><font size="-1">Rui Zhao, Kang Wang, Hui Su, Qiang Ji</font><br>
+						<i><font size="-1">ICCV 2019</font></i><br>
+						<i><font size="-1">We utilize graph convolution to extract structure-aware feature representation from pose data by exploiting the skeleton anatomy. Long short-term memory (LSTM) network is then used to capture the temporal dynamics of the data. Finally, the whole model is extended under the Bayesian framework to a probabilistic model in order to better capture the stochasticity and variation in the data.</font></i><br>
+ 				</td></tr></tbody></table>
+ 				<br> </br>
+
+ 				<table class="imgtable"><tbody><tr><td>
+ 					<img src="dynamic_2.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+      					<td align="left"><b><style="font-size:180%">
+        					<a href="https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhao_Bayesian_Hierarchical_Dynamic_Model_for_Human_Action_Recognition_CVPR_2019_paper.pdf" style="text-decoration: none">Bayesian Hierarchical Dynamic Model for Human Action Recognition</a></style="font-size:80%"></b> <br><font size="-1">Rui Zhao, Hui Su, and Qiang Ji</font><br>
+  					<i><font size="-1">CVPR 2019</font></i><br>
+  					<i><font size="-1">We proposed a probabilistic model called Hierarchical Dynamic Model (HDM). Leveraging on Bayesian framework, the model parameters are allowed to vary across different sequences of data, which increase the capacity of the model to adapt to intra-class variations on both spatial and temporal extent of actions. Meanwhile, the generative learning process allows the model to preserve the distinctive dynamic pattern for each action class.</font></i><br>
+ 				</td></tr></tbody></table>
+ 				<br> </br>
+
+				<table class="imgtable"><tbody><tr><td>
+ 				<img src="localization_1.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+      				<td align="left"><b><style="font-size:180%">
+        				<a href="Localization_1.pdf" style="text-decoration: none">Spatio-temporal Deep Q-networks for Human Activity Localization</a></style="font-size:80%"></b> <br><font size="-1">Wanru Xu, Jian Yu, Zhengjiang Miao, Lili Wan and Qiang ji</font><br>
+  				<i><font size="-1">IEEE Transaction on Circuits and Systmes for Video Technology, 2019</font></i><br>
+  				<i><font size="-1">We propose a unified spatio-temporal deep Q-network (ST-DQN), consisting of a temporal Q-network and a spatial Q-network, to learn an optimized search strategy. Specifically, the spatial Q-network is a novel two-branch sequence-to-sequence deep Q-network, called TBSS-DQN.</font></i><br>
+ 				</td></tr></tbody></table>
+ 				<br> </br>
+
+				<table class="imgtable"><tbody><tr><td>
+ 				<img src="localization_2.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+      				<td align="left"><b><style="font-size:180%">
+        				<a href="localization_2.pdf" style="text-decoration: none">Action Recognition and Localization with Spatial and Temporal Contexts</a></style="font-size:80%"></b> <br><font size="-1">Wanru Xu, Zhengjiang Miao, Jian Yu, Qiang ji</font><br>
+  				<i><font size="-1">Neurocomputing 2019</font></i><br>
+  				<i><font size="-1">We propose a principled dynamic model, called spatio-temporal context model (STCM), to simultaneously locate and recognize actions. The STCM integrates various kinds of contexts, including the temporal context that consists of the sequences before and after action as well as the spatial context in the surrounding of target. Meanwhile, a novel dynamic programming approach is introduced to accumulate evidences collected at a small set of candidates in order to detect the spatio-temporal location of action effectively and efficiently.</font></i><br>
+ 				</td></tr></tbody></table>
+ 				<br> </br>
+
+ <table class="imgtable"><tbody><tr><td>
+                                <img src="event_contexts.png" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+                                <td align="left"><b><style="font-size:180%">
+                                        <a href="../project_zw/activity_context.htm" style="text-decoration: none">Context-based human event recognition</a></style="font-size:80%"></b> <br><font size="-1">Xiaoyang Wang and  Qiang ji</font><br>
+                                <i><font size="-1">We propose to exploit and model contexts from differnet levels to perform robust human event recognition. </font></i><br>
+                                </td></tr></tbody></table>
+                                <br> </br>
+
+ <table class="imgtable"><tbody><tr><td>
+                                        <img src="hmm-real-time.png" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+                                        <td align="left"><b><style="font-size:180%">
+                                                <a href="file:///C:/Users/hjguo/Desktop/Lab%20Website/Intelligent%20Systems%20Lab.html" style="text-decoration: none">Real-Time Action Recognition using HMM</a></style="font-size:80%"></b> <br><font size="-1"> </font><br>
+                                        <i><font size="-1">In this work, we proposed a Hidden Markov Model for human action recognition in real-time. We obtained the skeleton positions of human from Kinect depth camera and the builtin software. Based on the skeleton information, Hidden Markov Model is used to model the transition between the hidden states that define the action. </font></i><br>
+                                </td></tr></tbody></table>
+                                <br> </br>
+
+                                <table class="imgtable"><tbody><tr><td>
+	 				<img src="detection_2.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+	      				<td align="left"><b><style="font-size:180%">
+	        				<a href="detection-2.pdf" style="text-decoration: none">Spatio-Temporal Deep Q-Network for Human Activity Localization</a></style="font-size:80%"></b> <br><font size="-1">Wanru Xu, Jian Yu, Zhenjiang Miao, Lili Wan, Qiang Ji</font><br>
+	  				<i><font size="-1">IEEE T-CSVT 2020</font></i><br>
+	  				<i><font size="-1">Human activity localization aims to recognize category labels and detect the spatio-temporal locations of activities in video sequences. Existing activity localization methods suffer from three major limitations. First, the search space is too large for three-dimensional (3D) activity localization, which requires the generation of a large number of proposals. Second, contextual relations are often ignored in these target-centered methods. Third, locating each frame independently fails to capture the temporal dynamics of human activity. To address the above issues, we propose a unified spatio-temporal deep Q-network (ST-DQN), consisting of a temporal Q-network and a spatial Q-network, to learn an optimized search strategy. Specifically, the spatial Q-network is a novel two-branch sequence-to-sequence deep Q-network, called TBSS-DQN. The network makes a sequence of decisions to search the bounding box for each frame simultaneously and accounts for temporal dependencies between neighboring frames. Additionally, the TBSS-DQN incorporates both the target branch and context branch to exploit contextual relations. The experimental results on the UCF-Sports, UCF-101, ActivityNet, JHMDB, and sub-JHMDB datasets demonstrate that our ST-DQN achieves promising localization performance with a very small number of proposals. The results also demonstrate that exploiting contextual information and temporal dependencies contributes to accurate detection of the spatio-temporal boundary.</font></i><br>
+	 				</td></tr></tbody></table>
+	 				<br> </br>
+
+	 				<table class="imgtable"><tbody><tr><td>
+	 				<img src="detection_3.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+	      				<td align="left"><b><style="font-size:180%">
+	        				<a href="detection-3.pdf" style="text-decoration: none">Deep Reinforcement Learning for Weak Human Activity Localization</a></style="font-size:80%"></b> <br><font size="-1">Wanru Xu, Zhenjiang Miao, Jian Yu, Qiang Ji</font><br>
+	  				<i><font size="-1">IEEE TIP 2020</font></i><br>
+	  				<i><font size="-1">Human activity localization aims at recognizing contents and detecting locations of activities in video sequences. With an increasing number of untrimmed video data, traditional activity localization methods always suffer from two major limitations. First, detailed annotations are needed in most existing methods, i.e., bounding-box annotations in every frame, which are both expensive and time consuming. Second, the search space is too large for 3D activity localization, which requires generating a large number of proposals. In this paper, we propose a unified deep Q-network with weak reward and weak loss (DWRLQN) to address the two problems. Certain weak knowledge and weak constraints involving the temporal dynamics of human activity are incorporated into a deep reinforcement learning framework under sparse spatial supervision, where we assume that only a portion of frames are annotated in each video sequence. Experiments on UCF-Sports, UCF-101 and sub-JHMDB demonstrate that our proposed model achieves promising performance by only utilizing a very small number of proposals. More importantly, our DWRLQN trained with partial annotations and weak information even outperforms fully supervised methods.</font></i><br>
+	 				</td></tr></tbody></table>
+	 				<br> </br>
+
+
+
+<h3><font size="+1">2.2 Complex Human Activity Modeling and Recognition </font></h3>
+
+
+
+<table class="imgtable"><tbody><tr><td>
+                                <img src="complex_spie.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+                                <td align="left"><b><style="font-size:180%">
+                                        <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Guo_Uncertainty-Guided_Probabilistic_Transformer_for_Complex_Action_Recognition_CVPR_2022_paper.pdf" style="text-decoration: none">Video-based complex human event recognition with a probabilistic transformer</a></style="font-size:80%"></b> <br><font size="-1">Hongji Guo, Alexander Aved, Collen Roller, Erika Ardiles-Cruz, Qiang Ji</font><br>
+                                <i><font size="-1">SPIE DCS 2023</font></i><br>
+                                <i><font size="-1">Complex human event recognition requires recognizing not only the constituent primitive actions but also, more importantly, their long range spatiotemporal interactions. To meet this requirement, we propose to exploit the self-attention mechanism in the Transformer to model and capture the long-range interactions among primitive actions. We further extend the conventional Transformer to a probabilistic Transformer in order to quantify the event recognition confidence and to detect anomaly events. Specifically, given a sequence of human 3D skeletons, the proposed model first performs primitive action localization and recognition. The recognized primitive human actions and their features are then fed into the probabilistic Transformer for complex human event recognition. By using a probabilistic attention score, the probabilistic Transformer can not only recognize complex events but also quantify its prediction uncertainty. </font></i><br>
+                                </td></tr></tbody></table>
+                                <br> </br>
+
+<table class="imgtable"><tbody><tr><td>
+                                <img src="complex_3.png" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+                                <td align="left"><b><style="font-size:180%">
+                                        <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Guo_Uncertainty-Guided_Probabilistic_Transformer_for_Complex_Action_Recognition_CVPR_2022_paper.pdf" style="text-decoration: none">Uncertainty-Guided Probabilistic Transformer for Complex Action Recognition</a></style="font-size:80%"></b> <br><font size="-1">Hongji Guo, Hanjing Wang, Qiang Ji</font><br>
+                                <i><font size="-1">CVPR 2022</font></i><br>
+                                <a href="ugpt.html">[Project Page]</a><br>
+                                <i><font size="-1">In this work, we introduce uncertainty-guided probabilistic Transformer (UGPT) for complex action recognition.  The selfattention mechanism of a Transformer is used to capture the complex and long-term dynamics of the complex actions. By explicitly modeling the distribution of the attention scores, we extend the deterministic Transformer to a probabilisticTransformer in order to quantify the uncertainty of the prediction. The model prediction uncertainty is used to improve both training and inference. Specifically, we propose a novel training strategy by introducing a majority model and a minority model based on the epistemic uncertainty. During the inference, the prediction is jointly made by both models through a dynamic fusion strategy.</font></i><br>
+                                </td></tr></tbody></table>
+                                <br> </br>
+
+
+<table class="imgtable"><tbody><tr><td>
+                                <img src="complex_1.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+                                <td align="left"><b><style="font-size:180%">
+                                        <a href="https://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Swears_Complex_Activity_Recognition_2014_CVPR_paper.pdf" style="text-decoration: none">Complex Activity Recognition Using Constrained DBN (GCDBN) in Sports and Surveillance Video</a></style="font-size:80%"></b> <br><font size="-1">Eran Swears, Anthony Hoogs, Qiang Ji and Kim Boyer</font><br>
+                                <i><font size="-1">CVPR 2014</font></i><br>
+                                <i><font size="-1">We propose a novel structure learning solution that fuses the Granger Causality statistic, a direct measure of temporal dependence, with the Adaboost feature selection algorithm to automatically constrain the temporal links of a DBN in a discriminative manner. This approach enables us to completely define the DBN structure prior to parameter learning, which reduces computational complexity in addition to providing a more descriptive structure.</font></i><br>
+                                </td></tr></tbody></table>
+                                <br> </br>
+
+ 				<table class="imgtable"><tbody><tr><td>
+ 				<img src="complex_2.PNG" alt="Rotate-and-Renders" width="430px">&nbsp;</td>
+      				<td align="left"><b><style="font-size:180%">
+        				<a href="complex_2.pdf" style="text-decoration: none">Modeling Temporal Interactions with Interval Temporal Bayesian Networks for Complex Activity Recognition</a></style="font-size:80%"></b> <br><font size="-1">Yongmian Zhang, Yifan Zhang, Eran Swears, Natalia Larios, Ziheng Wang and Qiang Ji</font><br>
+  				<i><font size="-1">TPAMI 2014</font></i><br>
+  				<i><font size="-1">We introduce the interval temporal Bayesian network (ITBN), a novel graphical model that combines the Bayesian Network with the interval algebra to explicitly model the temporal dependencies among basic human actions over time intervals. Advanced machine learning methods are introduced to learn the ITBN model structure and parameters.</font></i><br>
+ 				</td></tr></tbody></table>
+ 				<br> </br>
+
+
+ 				
+<!--
+				<h2><font size="+1">3. Human Body Detection and Tracking</font></h2>
+				<ul>
+                                <li> 
+					<h5><a href="../project_zw/VIRAT.htm" target="_blank">Human Tracking and Activity Recognition in Urban Environment</a> (Sponsors: DARPA VIRAT and Army)</h5>
+					</li>
+					<li>
+					<h5><a href="../../qji/Activity/people_track.htm" target="_blank">Multi-people detection and tracking</a></h5>
+					</li>
+					<li>
+						<h5><a href="../body/body.html" target="_blank">Human upper body tracking and hand gesture recognition</a> (Sponsor: Mobinex)</h5>
+					</li>
+				</ul>
+			</div>
+
+            
+            <div>
+				<h2> <font size="+1"> 4. Model-based 2D/3D Body Pose and Landmark Estimation </font></h2>
+			
+<ul>
+                                <li> 
+					<h5><a href="3Dpose_Yufei/3D_latest.html" target="_blank">3D Body Pose and Landmark Estimation</h5>
+					</li>
+					<li>
+					<h5><a href="3Dpose_Yufei/2D.html" target="_blank">2D Body Pose and Landmark Estimation</a></h5>
+					</li>
+				</ul>
+-->
+
+</div>
+
+
+			<div>
+				<h2><font size="+1">3. Demos</font></h2>
+					<p><a href="https://www.youtube.com/watch?v=euyC6QF1qtA"><font size="+1">Upper body gesture recognition</font></a></p> 
+<a href="../gaot/tian_gesture.html"> Gesture recognition for teaching mathematics </a>
+
+<p><strong>Action recognition:</strong></p>
+							<img src="https://sites.ecse.rpi.edu/~cvrl/HumanActionActivity/clapping.gif", width="302.4" height="201.6" /> 
+							<img src="https://sites.ecse.rpi.edu/~cvrl/HumanActionActivity/throw.gif", width="302.4" height="201.6" /> 
+							<img src="https://sites.ecse.rpi.edu/~cvrl/HumanActionActivity/waving.gif", width="302.4" height="201.6" /> 
+							<p> &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Clapping    &nbsp;&nbsp;      &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;  Throw          &nbsp;&nbsp;      &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;     &nbsp;&nbsp; &nbsp;&nbsp;    Waving          </p>
+
+
+
+
+</div>
+
+                        <div>
+
+				<h2><a href="../database/Activity_Datasets.htm"><font size="+1"> 4. Activity/action recognition datasets </a></h2>
+			</div>
+
+			<div>
+				<h2><a href="../project_zw/activity_publication.htm"><font size="+1"> 5. Related Publications </a></h2>
+			</div>
+        </tr>
+        <tr>
+
+	</div>
+
+	<div id="footer">
+		<div>
+			<p>© Copyright 2020. All rights reserved.</p>
+		</div>
+	</div>
+
+<!-- Start of StatCounter Code for Default Guide -->
+
+
+<!-- End of StatCounter Code for Default Guide -->
+
+
+
+</div></body></html>
