@@ -1,0 +1,116 @@
+
+
+
+<!DOCTYPE html>
+<!-- Template by freewebsitetemplates.com -->
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Intelligent Systems Lab</title>
+<link rel="stylesheet" type="text/css" href="../style.css" media="all" />
+</head>
+<body>
+	<div id="header">
+			<div id="logo">
+				<a href="../../../../research-bayesian.html"><img src="../images/lablogo.jpg" alt="" /></a>		
+			</div>		
+			<ul>
+				<li><a href="../../../../research-bayesian.html"><span>home</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/people_zw.html"><span>People</span></a></li>
+				<li class="selected"><a href="../../../../research-bayesian.html"><span>Research</span></a></li>
+				<li ><a href="https://sites.ecse.rpi.edu/~cvrl/database_zw.html"><span>Database</span></a></li>
+				<li ><a href="https://sites.ecse.rpi.edu/~cvrl/project_zw/href%3D"http://www.ecse.rpi.edu/~qji/publications.html"><span>Publications</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/Demo/demo1.htm"><span>Demos</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/course_zw.html"><span>Courses</span></a></li>
+                <li><a href="https://sites.ecse.rpi.edu/~cvrl/code_zw.html"><span>code</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/contact_zw.html"><span>contact us</span></a></li>					
+			</ul>
+	</div>
+	<div id="body">
+		<div class="about">
+			<h1>Uncertainty Quantification</h1>
+			<div>
+				<h2>Introduction</h2>
+				<p>
+				Uncertainty quantification seeks to determine how trustable the predictions are. Predictive uncertainty can be divided into epistemic uncertainty and aleatoric uncertainty. Epistemic uncertainty measures what the model does not know about the input due to a lack of knowledge. Epistemic uncertainty is hence inversely proportional to the training data density. High epistemic uncertainty arises in regions, where there are few or no observations. Aleatoric uncertainty measures the natural stochasticity in the data.  High aleatoric uncertainty is expected for inputs with high perturbations. 
+				</p>
+				<p>
+				Bayesian deep learning (BDL) offers a principled approach to compute both aleatoric and epistemic uncertainties. Instead of using a point-estimated model to perform the prediction, it constructs the posterior distribution of the model parameters. BDL performs prediction by integrating predictions from different models sampled from the parameter posterior, hence avoiding overfitting and allowing systematically quantifying the predictive uncertainty. 
+				</p>
+				<p>
+				Our research develops advanced BDL methods for accurately and efficiently quantifying the predictive uncertainties. We have demonstrated the effectiveness of our proposed methods on various machine learning applications such as out-of-distribution detection and image classification under distributional shifts.
+				</p>
+			</div>
+			<div>
+				<h2>Recent Work</h2>
+				<div>
+					<h3> Diversity-enhanced Probabilistic Ensemble For Uncertainty Estimation </h3>
+					<p>
+					In this research, we propose the diversity-enhanced probabilistic ensemble method, a Bayesian framework to estimate both epistemic and aleatoric uncertainty. Specifically, we construct the probabilistic ensemble model by building a Gaussian distribution of the model parameters for each ensemble component using Laplacian approximation in a post-processing manner. Then a mixture of Gaussian model is established with learnable and refinable parameters in an EM-like algorithm. During ensemble training, we leverage the uncertainty estimated from previous models as guidance when training the next one such that the new model will focus more on the regions where previous models do not have sufficient knowledge.</p>
+					<p>
+					We both theoretically and empirically show improved diversity by the exploration of each ensemble subspace using LA and the adaptive ensemble training strategy. The enhanced diversity enables better modeling of the parameter posterior, hence leading to better uncertainty quantification performance.
+					</p>				
+				</div>
+				<div>
+					<h3> Hierarchical Probabilistic Neural Network (HPNN) for Efficient and Accurate Uncertainty Quantification </h3>
+					<p>
+					This research introduces the Hierarchical Probabilistic Neural Network (HPNN), a single-network sampling-free method for both epistermic and aleatoric uncertainty quantification. As an evidential deep learning method, HPNN can efficiently estimate the uncertainties within a single deterministic forward pass of the neural network. Specifically, evidential deep learning treats the distribution parameters for the output variables as random variables that follow a learnable conjugate prior distribution. To learn accurate conjugate distribution, we introduce an additional regularization term to distill the knowledge from the Bayesian neural networks (BNNs) into HPNN. Different methods (Laplace approximation
+and ensemble ) are used to apprximate the BNN.
+We further propose to replace the Dirichlet prior distribution assmuption with 
+the normalizing flow to obtain a more accurate estimation of the prior distribution. To relax assumptions, we propose a self-regularized training strategy for HPNN using Laplacian Approximation (LA). The self-distillation strategy avoids the heavy burden on additional BNNs, ensemble models, density models as well as out-of-distribution samples.
+					</p>		
+				</div>
+				<div>
+					<h3> Gradient-based Epistemic Uncertainty Quantification For Pre-trained Models </h3>
+					<p>
+					Epistemic uncertainty quantification (UQ) identifies where models lack knowledge. Traditional approaches to UQ, typically reliant on Bayesian frameworks, fall short when applied to pre-trained models outside the Bayesian paradigm. Our research tackles the challenge of quantifying epistemic uncertainty in any pre-trained model without necessitating access to the original dataset, alterations to the model, or constraints on the model's architecture and training methodology. We introduce a novel gradient-based method for epistemic UQ that evaluates model output gradients in relation to parameters, pinpointing where adjustments are needed for a more accurate input representation. Contrary to the belief that epistemic uncertainty can only be measured by comparing various models, our approach provides theoretical backing for the efficacy of gradient-based UQ. We enhance this method by applying class-specific gradient weights and layer-specific emphasis, improving the discernment of contributions across different network layers. Our method also incorporates a hybrid of gradient and perturbation techniques to refine the gradients. Tested on tasks like out-of-distribution detection, uncertainty calibration, and active learning, our approach outperforms existing UQ techniques for pre-trained models, showcasing its broad applicability and effectiveness.
+					</p>		
+				</div>	
+			
+				
+			</div>
+			<div>
+				<h2>Publications</h2>
+				<ul>
+					<li>
+						<p>	Wang Ma, Hanjing Wang, Yufei Zhang, Darsha Udayanga, and Qiang Ji,
+Towards Knowledge-augmented Bayesian Deep Learning For Computer Vision 
+Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026. 
+<a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_Towards_Knowledge-augmented_Bayesian_Deep_Learning_For_Computer_Vision_CVPR_2026_paper.pdf">[PDF]</a>
+						</p>
+
+					</li>
+					 <li>
+                                                <p>    
+Wang Ma, Debarun Bhattacharjya, Junkyu Lee, Nhan H Pham, Harsha Kokel, and Qiang Ji,
+Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles, 
+AAAI 2026 Workshop on Assessing and Improving Reliability of Foundation Models in the Real World, 2026.
+<a href="https://openreview.net/pdf?id=jfq9DUrW90">[PDF]</a>
+                                                </p>
+
+                                        </li>
+				<li>
+				<p> Hanjing Wang and Qiang Ji. Diversity-enhanced Probabilistic Ensemble For Uncertainty Estimation. 39th Conference on Uncertainty in Artificial Intelligence (UAI), 2023. <a href="https://proceedings.mlr.press/v216/wang23c.html">[PDF]</a></p>
+				</li>
+				<li>
+				<p> Hanjing Wang, and Qiang Ji. Epistemic Uncertainty Quantification For Pre-trained Neural Networks. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024. </p>
+				</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div id="footer">
+		<div>
+			<p>&copy Copyright 2012. All rights reserved</p>
+		</div>
+	</div>
+</body>
+
+<!-- Start of StatCounter Code for Default Guide -->
+
+
+<!-- End of StatCounter Code for Default Guide -->
+
+
+</html>

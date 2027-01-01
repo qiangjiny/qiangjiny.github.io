@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<!-- Template by freewebsitetemplates.com -->
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Intelligent Systems Lab</title>
+<link rel="stylesheet" type="text/css" href="../style.css" media="all" />
+</head>
+<body>
+	<div id="header">
+			<div id="logo">
+				<a href="../../../../research-causal.html"><img src="../images/lablogo.jpg" alt="" /></a>		
+			</div>		
+			<ul>
+				<li><a href="../../../../research-causal.html"><span>home</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/people_zw.html"><span>People</span></a></li>
+				<li class="selected"><a href="../../../../research-causal.html"><span>Research</span></a></li>
+				<li ><a href="https://sites.ecse.rpi.edu/~cvrl/database_zw.html"><span>Database</span></a></li>
+				<li ><a href="https://sites.ecse.rpi.edu/~cvrl/project_zw/href%3D"http://www.ecse.rpi.edu/~qji/publications.html"><span>Publications</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/Demo/demo1.htm"><span>Demos</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/course_zw.html"><span>Courses</span></a></li>
+                <li><a href="https://sites.ecse.rpi.edu/~cvrl/code_zw.html"><span>code</span></a></li>
+				<li><a href="https://sites.ecse.rpi.edu/~cvrl/contact_zw.html"><span>contact us</span></a></li>					
+			</ul>
+	</div>
+	<div id="body">
+		<div class="about">
+			<h1>Causal Representation Learning</h1>
+			<div>
+				<h2>Introduction</h2>
+				<p>
+				Representation learning aims to retrieve low-dimensional representations that summarize the high-dimensional input data including images, videos, or texts. The learned representations can be employed for various downstream tasks. However, traditional representation learning intrinsically relies on statistical correlations, which may incorporate spurious relations resulting from selection bias in data. To tackle such an issue, current methods aim to learn the representations from multi-domain data, which cannot guarantee the performance in a new domain and is restrictive for general applications. Hence we focus on learning the causal representations from single-domain data, which is more admissible in practice. 
+				</p>	
+				<p>
+				Causal representation learning, instead of relying on superficial correlations, employs a structural causal model (SCM) to capture the underlying data generation mechanism that encodes the intrinsic, stable, and interpretable causal relations in data. Hence, causal representations are robust to exogenous factor changes, invariant under distribution shifts, and hence generalize well to OOD settings. However, current causal representation learning methods are limited in several aspects. First, they often adopt merely the direct causes (also known as causal features) w.r.t label, ignoring the direct effects (anti-causal features) or other related features that are also predictive and discriminative. Moreover, some works assume causal sufficiency, ignoring the effects of the latent confounders that introduce spurious correlations between representations and the label. 
+				</p>		
+				<p>
+				To address these limitations, we propose a deep causal learning framework that augments the deep learning models with causal representation learning to learn a local causal graph, which consists of causal features that are discriminative, invariant, and interpretable for predicting the label. 
+				</p>
+			</div>
+			<div>
+				<h2>Recent Works</h2>
+				<div>
+					<h3> Causal Markov Blanket Representation Learning for Out-of-distribution Generalization </h3>
+					<p> 
+					This research addresses the poor out-of-distribution (OOD) generalization issue in the realm of machine learning and computer vision. Current methods aim to secure invariant representations by either harnessing domain expertise or leveraging data from multiple domains. In this paper, we introduce a novel approach that involves acquiring Causal Markov Blanket (CMB) representations to improve prediction performance in the face of distribution shifts. Causal Markov Blanket representations comprise the direct causes and effects of the target variable. Theoretical analyses have demonstrated their capacity to harbor maximum information about the target, resulting in minimal Bayes error during prediction. To elaborate, our approach commences with the introduction of a novel structural causal model (SCM) equipped with latent representations, designed to capture the underlying causal mechanisms governing the data generation process. Subsequently, we propose a CMB representation learning framework that derives representations conforming to the proposed SCM. In comparison to state-of-the-art domain generalization methods, our approach exhibits robustness and adaptability under distribution shifts. Please refer to the <a href="https://openreview.net/pdf?id=6YIX9sc7Xt">[PDF]</a>
+					</p>	
+					<h3> Causal Representation Learning and Inference for Generalizable Cross-Domain Predictions </h3>
+					<p> 
+					This research addresses the poor cross domain generalization issue for machine learning and computer vision tasks. Current methods utilize data from multiple domains and seek to transfer invariant representations to new and unseen domains. This paper proposes to perform causal inference on a transportable, invariant interventional distribution to improve prediction performance under distribution shifts. To do so, we first propose an identifiable structural causal model (SCM) to capture the underlying causal mechanism that underpins the data generation process. Subject to the proposed SCM model, we then introduce a latent representation learning framework, allowing us to discover latent variables and capture the underlying data generation mechanisms. Next, we propose an inference procedure to estimate the invariant, transportable interventional distribution that can account for confounding effects between input and label. Furthermore, we empirically demonstrate the robustness of our proposed method under distribution shifts across multiple benchmark real datasets. Empirical results show that our proposed method outperforms the majority of domain generalization baselines, achieving state-of-the-art performance.
+					</p>			
+				</div>	
+			</div>
+			<div>
+				<h2>Publications</h2>
+				<ul>
+				<li>
+				<p> Naiyu Yin, Hanjing Wang, Tian Gao, Amit Dhurandhar, Qiang Ji. Causal Markov Blankett Representation Learning for Out-of-distribution Generalization. Causal Representation Learning Workshop at NeurIPS, 2023. <a href="https://openreview.net/pdf?id=6YIX9sc7Xt">[PDF]</a> </p>
+				</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div id="footer">
+		<div>
+			<p>&copy Copyright 2023. All rights reserved</p>
+		</div>
+	</div>
+</body>
+
+<!-- Start of StatCounter Code for Default Guide -->
+
+
+<!-- End of StatCounter Code for Default Guide -->
+
+
+</html>
