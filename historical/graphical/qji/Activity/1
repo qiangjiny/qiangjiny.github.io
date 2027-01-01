@@ -1,0 +1,320 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=us-ascii">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 11">
+<meta name=Originator content="Microsoft Word 11">
+<link rel=File-List href="activity_index_files/filelist.xml">
+<link rel=Edit-Time-Data href="activity_index_files/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Qiang Ji</o:Author>
+  <o:LastAuthor>Qiang Ji</o:LastAuthor>
+  <o:Revision>12</o:Revision>
+  <o:TotalTime>15</o:TotalTime>
+  <o:Created>2008-04-04T01:15:00Z</o:Created>
+  <o:LastSaved>2008-05-30T21:45:00Z</o:LastSaved>
+  <o:Pages>1</o:Pages>
+  <o:Words>491</o:Words>
+  <o:Characters>2804</o:Characters>
+  <o:Lines>23</o:Lines>
+  <o:Paragraphs>6</o:Paragraphs>
+  <o:CharactersWithSpaces>3289</o:CharactersWithSpaces>
+  <o:Version>11.9999</o:Version>
+ </o:DocumentProperties>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:Zoom>150</w:Zoom>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:Compatibility>
+   <w:UseFELayout/>
+  </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+ </w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" LatentStyleCount="156">
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:SimSun;
+	panose-1:2 1 6 0 3 1 1 1 1 1;
+	mso-font-alt:SimSun;
+	mso-font-charset:134;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:3 135135232 16 0 262145 0;}
+@font-face
+	{font-family:Verdana;
+	panose-1:2 11 6 4 3 5 4 4 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:536871559 0 0 0 415 0;}
+@font-face
+	{font-family:SimSun;
+	panose-1:2 1 6 0 3 1 1 1 1 1;
+	mso-font-charset:134;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:3 135135232 16 0 262145 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:SimSun;}
+h3
+	{mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:3;
+	font-size:13.5pt;
+	font-family:"Times New Roman";}
+a:link, span.MsoHyperlink
+	{color:blue;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:blue;
+	text-decoration:underline;
+	text-underline:single;}
+span.SpellE
+	{mso-style-name:"";
+	mso-spl-e:yes;}
+span.GramE
+	{mso-style-name:"";
+	mso-gram-e:yes;}
+@page Section1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.25in 1.0in 1.25in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:1960916489;
+	mso-list-type:hybrid;
+	mso-list-template-ids:1320477106 67698689 67698691 67698693 67698689 67698691 67698693 67698689 67698691 67698693;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.25in;
+	mso-level-number-position:left;
+	margin-left:.25in;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l0:level2
+	{mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level3
+	{mso-level-tab-stop:1.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level4
+	{mso-level-tab-stop:2.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level5
+	{mso-level-tab-stop:2.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level6
+	{mso-level-tab-stop:3.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level7
+	{mso-level-tab-stop:3.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level8
+	{mso-level-tab-stop:4.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level9
+	{mso-level-tab-stop:4.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Table Normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-parent:"";
+	mso-padding-alt:0in 5.4pt 0in 5.4pt;
+	mso-para-margin:0in;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:#0400;
+	mso-fareast-language:#0400;
+	mso-bidi-language:#0400;}
+</style>
+<![endif]-->
+</head>
+
+<body lang=EN-US link=blue vlink=blue style='tab-interval:.5in'>
+
+<div class=Section1>
+
+<h3 align=center style='margin-bottom:13.5pt;text-align:center'><span
+style='font-size:20.0pt'>Human Detection, Tracking, and Activity Understanding<o:p></o:p></span></h3>
+
+<h3 style='margin:0in;margin-bottom:.0001pt;text-align:justify;text-justify:
+inter-ideograph;text-indent:.25in'><span style='font-size:16.0pt'>The
+Intelligent Systems Laboratory at RPI has long performed research related to
+human activity modeling and recognition. Specifically, our related efforts
+include two areas: computer vision and probabilistic graphical models. In
+computer vision, we have performed research in face detection and tracking,
+human detection and tracking, human activity modeling and recognition. These
+efforts have led to algorithms and software for real time multi-view face
+detection and tracking, multi-target human body detection and tracking, human
+action and facial activity recognition. <o:p></o:p></span></h3>
+
+<h3 style='margin:0in;margin-bottom:.0001pt;text-align:justify;text-justify:
+inter-ideograph;text-indent:.25in'><span style='font-size:16.0pt'>In
+probabilistic graphical models, we have significant experience in developing
+theories for graphical model learning and efficient inference for different
+graphical models including Hidden Markov Models, Conditional Random Fields,
+Dynamic Bayesian Networks, and the Influence Diagrams. In addition, we have
+applied graphical models to different applications including information
+fusion, human action modeling and recognition, facial activity understanding,
+image and video segmentation, and decision making. The latest research in human
+activity modeling and recognition has demonstrated the superior performance of
+the probabilistic graphical models over other competing methodologies. We are
+currently combining various graphical models to develop a unified hierarchical
+probabilistic model for activity modeling, representation, and inference. <o:p></o:p></span></h3>
+
+<h3 style='margin:0in;margin-bottom:.0001pt;text-align:justify;text-justify:
+inter-ideograph;text-indent:.25in'><span style='font-size:16.0pt'>Our current
+efforts include person-object activity/event recognition (DARPA VIRAT program), persistent detection, tracking and activity recognition of
+dismounts (sponsored by Army Research Office) and face recognition from
+distance for maritime applications (Sponsored by ONR). Our efforts in these
+areas have been supported by different governmental agencies including DARPA,
+ARO, ONR, AFOSR, and NSF. <br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></h3>
+
+<h3 style='margin:0in;margin-bottom:.0001pt'><span style='font-size:18.0pt'>Most
+Related Projects:<o:p></o:p></span></h3>
+
+<h3><span style='font-family:Symbol;mso-ascii-font-family:"Times New Roman"'>&middot;</span><span
+style='mso-spacerun:yes'>&nbsp; </span><span style='font-family:Verdana'><a
+href="http://www.ecse.rpi.edu/homepages/qji/Activity/people_track.htm">Multi-people
+detection and tracking </a><u1:p></u1:p></span></h3>
+
+<h3><span style='font-family:Symbol;mso-ascii-font-family:"Times New Roman"'>&middot;</span><span
+style='mso-spacerun:yes'>&nbsp; </span><span style='font-family:Verdana'><a
+href="http://www.ecse.rpi.edu/homepages/qji/Activity/people_track.htm">Multi-people
+detection and tracking </a><u1:p></u1:p></span></h3>
+
+<h3><span class=GramE><span style='font-family:Symbol;mso-ascii-font-family:
+"Times New Roman"'>&middot;</span><span style='mso-spacerun:yes'>&nbsp; </span></span><span
+style='font-family:Verdana'><a
+href="http://www.ecse.rpi.edu/~cvrl/zengzhi/html/ActivityRecognition/activitydemo.htm">Persistent
+Dismount Tracking and Activity Recognition in Urban Environment (Sponsor: Army
+via IAI) </a><u1:p></u1:p></span></h3>
+
+<h3><span style='font-size:18.0pt'>Other Related Projects:</span> </h3>
+
+<h3 style='margin-left:.25in;text-indent:-.25in;mso-list:l0 level1 lfo2;
+tab-stops:list .25in'><![if !supportLists]><span style='font-family:Symbol;
+mso-fareast-font-family:Symbol;mso-bidi-font-family:Symbol;font-weight:normal;
+mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>&middot;<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><![endif]><span style='font-family:Verdana'><a
+href="http://www.ecse.rpi.edu/~cvrl/Jixu/Upperbody/bodyTracking.htm">Human
+upper body tracking and hand gesture recognition</a> (Sponsor: <span
+class=SpellE>Mobinex</span>)<o:p></o:p></span></h3>
+
+<h3><span class=GramE><span style='font-family:Symbol;mso-ascii-font-family:
+"Times New Roman"'>&middot;</span><span style='mso-spacerun:yes'>&nbsp; </span></span><span
+style='font-family:Verdana'><a
+href="http://www.ecse.rpi.edu/homepages/qji/Face/face.html">Multi-view human
+face detection, tracking, and recognition (Sponsors: AFOSR, TSWG, and <span
+class=SpellE>Darpa</span>)</a><u1:p></u1:p></span></h3>
+
+<h3><span style='font-family:Symbol;mso-ascii-font-family:"Times New Roman"'>&middot;</span><span
+style='font-family:Verdana'> <a
+href="http://www.ecse.rpi.edu/~qji/Activity/face_iris.htm">A Robust
+Non-cooperative Face/Iris Recognition Scheme from distance in Maritime Domain
+(Sponsor: ONR via IAI) </a><u1:p></u1:p></span></h3>
+
+<h3><span class=GramE><span style='font-family:Symbol;mso-ascii-font-family:
+"Times New Roman"'>&middot;</span><span style='mso-spacerun:yes'>&nbsp; </span></span><span
+style='font-family:Verdana'><a
+href="http://www.ecse.rpi.edu/~cvrl/tongy/spontaneous_facial_activity_recognition.htm">Facial
+activity modeling and recognition (sponsor: <span class=SpellE>Darpa</span>) </a><u1:p></u1:p></span></h3>
+
+<h3><span class=GramE><span style='font-family:Symbol;mso-ascii-font-family:
+"Times New Roman"'>&middot;</span><span style='mso-spacerun:yes'>&nbsp; </span></span><span
+style='font-family:Verdana'><a
+href="http://www.ecse.rpi.edu/~cvrl/zhiwei/FacialBebaviourIndex.html">Vision
+Based Human Computer Interaction: <br>
+Eye Detection, gaze tracking, facial feature tracking, 3D face pose tracking,
+facial expression analysis, and face tracking</a><u1:p></u1:p></span></h3>
+
+<h3><span class=GramE><span style='font-family:Symbol;mso-ascii-font-family:
+"Times New Roman"'>&middot;</span><span style='mso-spacerun:yes'>&nbsp; </span></span><span
+style='font-family:Verdana'><a
+href="http://www.ecse.rpi.edu/~qji/Activity/activity_publications.htm">Related
+Publications </a><u1:p></u1:p></span></h3>
+
+<h3>For further information, please contact Prof.<span
+style='mso-spacerun:yes'>&nbsp; </span><span class=SpellE>Qiang</span> <span
+class=SpellE>Ji</span> at <a href="mailto:qji@ecse.rpi.edu">qji@ecse.rpi.edu</a>
+</h3>
+
+<h3><!--WEBBOT bot="HTMLMarkup" startspan ALT="Site Meter" -->
+<script type="text/javascript" language="JavaScript">var site="s17QiangJi"</script>
+<script type="text/javascript" language="JavaScript1.2" src="http://s17.sitemeter.com/js/counter.js?site=s17QiangJi">
+</script>
+<noscript>
+<a href="http://s17.sitemeter.com/stats.asp?site=s17QiangJi" target="_top">
+<img src="http://s17.sitemeter.com/meter.asp?site=s17QiangJi" alt="Site Meter" border="0"/></a>
+</noscript>
+<!-- Copyright (c)2002 Site Meter -->
+<!--WEBBOT bot="HTMLMarkup" Endspan --></h3>
+
+</div>
+
+</body>
+
+</html>

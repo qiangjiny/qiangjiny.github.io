@@ -1,0 +1,215 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html> <head>
+<title>Structure learning sofware</title>
+</head>
+
+<body>
+  <script language="javascript">
+function enviar() {
+if (document.frm.name.value.length < 3 ||
+document.frm.name.value.length > 50) {
+alert ('Please fill the name field');
+document.frm.name.focus();
+return;
+}
+
+if (document.frm.os.value.length < 1 ||
+document.frm.os.value.length > 50 ||
+document.frm.os.value == 'nooption') {
+alert ('Please choose an Operating System');
+document.frm.os.focus();
+return;
+}
+
+if (document.frm.email.value.length < 3 ||
+document.frm.email.value.length > 50 ||
+document.frm.email.value.indexOf('@')<=0 ||
+document.frm.email.value.indexOf('.')<=0) {
+alert ('Please fill the email field');
+document.frm.email.focus();
+return;
+}
+document.frm.submit();
+}
+</script>
+
+
+<h1>Structure learning software</h1>
+<p>Please refer to the <a href="http://jmlr.csail.mit.edu/papers/v12/decampos11a.html">JMLR paper</a> for further details regarding the algorithm.
+<b>Latest version of the software is from January/2012. There were important updates with respect to previous versions.
+</b>
+</p>
+<pre>
+@article{decampos11aJMLR,
+  title={Efficient Structure Learning of Bayesian Networks using Constraints},
+  authors={Cassio P. de Campos and Qiang Ji},
+  volume={12},
+  pages={663--689},
+  year={2011},
+  journal={Journal of Machine Learning Research},
+  url={http://www.jmlr.org/papers/volume12/decampos11a/decampos11a.pdf},
+}
+</pre>
+
+
+<!--
+<p><u><b>I am currently updating this page and the version of the software. I apologize in case something temporarily breaks down.</b>
+</u></p>
+-->
+<p>
+The algorithm presented here also appeared in the paper
+<a href="http://doi.acm.org/10.1145/1553374.1553389">Structure Learning of Bayesian Networks using Constraints</a>, presented at
+the 26th International Conference on Machine Learning (2009), by <i>Cassio
+P. de Campos, Zhi Zeng</i>, and <i>Qiang Ji</i>, however the JMLR version is more complete and accurate, covering also BD scores (besides BIC/AIC). 
+Please cite this paper (or preferable the JMLR version) in
+   case you make use of the software in other publications.
+Please read the comments below before
+using it, as there is important information here (even if you want to make your implementation, I suggest you to read all this document). A possible bibtex:
+
+<pre>
+@inproceedings{1553389,
+ author = {de Campos, Cassio P. and Zeng, Zhi and Ji, Qiang},
+ title = {Structure learning of {B}ayesian networks using constraints},
+ booktitle = {ICML '09: Proceedings of the 26th Annual International Conference on Machine Learning},
+ year = {2009},
+ isbn = {978-1-60558-516-1},
+ pages = {113--120},
+ location = {Montreal, Quebec, Canada},
+ doi = {http://doi.acm.org/10.1145/1553374.1553389},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ }
+</pre>
+
+<p>
+This paper addresses exact learning of Bayesian network structure from data
+and expert's knowledge based on score functions that are decomposable. First,
+it describes useful properties that strongly reduce the time and memory costs
+of many known methods such as hill-climbing, dynamic programming and sampling
+variable orderings. Secondly, a branch and bound algorithm is presented that
+integrates structural constraints with data in a way to
+guarantee global optimality with respect to the score function. It is an
+any-time procedure because, if stopped, it provides the best current solution
+and an estimation about how far it is from the global solution. We show
+empirically the advantages of the properties and the constraints, and the
+applicability of the algorithm to large data sets (up to one hundred
+variables) that cannot be handled by other current methods (limited to around
+30 variables).
+
+<p>Any questions about the software, please write an email to 
+<i>cassio<!-- comm-->pc<!-- com1 --> @ <!-- com2 -->acm . <!-- com2-->or<!-- com4 -->g</i>.
+The version available here allows the use of structural constraints, but <u>it ignores 
+parameter constraints. In fact one of the derivations for parameter constraints that appears in the ICML paper is
+incorrect (we sorry for that)</u>, and rethinking about it, parameters constraints as explained in the paper
+are not very appealing (at least we did not find yet a good compromise for them). Hence, we have
+postponed to explore further ideas related to parameter constraints. 
+If you want to discuss on that or have ideas to make the
+parameter constraints more sensible, please write an email.
+<!--This is due to the license of the convex optimizer.-->
+Structural constraints are more interesting (at least with the applications we have
+tried so far).
+
+<p>The input file to run the code has the following specification:
+first line contains five integer numbers <i>m, n, k, t, s</i> separated by spaces.
+<i>m</i> is the number of data samples in the file, <i>n</i> is the number of variables,
+<i>k</i> is the number of parameter constraints, <i>t</i> is the number of structural constraints,
+and <i>s</i> is a boolean (0 or 1) to indicate if a starting solution is given in the file.
+Following the first line, it comes the constraints, one per line. After the constraints,
+a matrix <i>n</i> by <i>n</i> must contain the arcs that are mandatory or denied. A <i>1</i> entry
+in the position <i>(i,j)</i> means that the arc from variable <i>j</i> to variable <i>i</i> is
+prohibited. A <i>-1</i> entry means that such arc is mandatory. Note that these restrictions might also be
+enforced by the constraints, but we adopted also this matrix to facilitate the input in some cases. A
+zero entry means that the arc may or may not be present (that is, no constraint for that arc). If <i>s</i> is one, then another
+<i>n</i> by <i>n</i> matrix must contain the starting solution, which must satisfy all the constraints.
+This last matrix is boolean (contains zeros and ones). The ones of line <i>i</i> indicate which are
+the parents of the variable <i>i</i>. Note that all indices start from zero.
+Finally, the data set must be given. Each line must have <i>n</i> integers representing
+a sample of all the variables. Again, the states of the variables are supposed to start from zero, and
+the maximum integer plus one in a given variable is used as the total number of states (e.g. if a variable is
+ternary, then its states must be 0, 1 and 2). Some examples
+are found here: <a href="https://sites.ecse.rpi.edu/~cvrl/structlearning/tests/test1.txt">test1.txt</a>,
+<a href="https://sites.ecse.rpi.edu/~cvrl/structlearning/tests/test2.txt">test2.txt</a>, and 
+<a href="https://sites.ecse.rpi.edu/~cvrl/structlearning/tests/test3.txt">test3.txt</a> (this is an example of
+an infeasible case, because constraints cannot be satisfied). There are more two test files in this <a href="https://sites.ecse.rpi.edu/~cvrl/structlearning/tests">folder</a>. 
+
+<p>The constraints
+allow two predicates: <i>a(X,Y)</i> and <i>d(X,l,op)</i>. The predicate <i>a(X,Y)</i> means the arc from <i>Y</i>
+to <i>X</i>, and <i>d(X,l,op)</i> means the in-degree of <i>X</i> being equal to <i>l</i> (if <i>op</i>
+is <i>eq</i>) or less than <i>l</i> (when <i>op</i> is <i>lt</i>; in fact we also allow <i>gt</i> to mean
+greater than, although it could be possible to obtain it from the others). Each constraint is a clause
+in disjunctive form. The elements may be just separated by spaces, which gives the meaning of the logical
+operator <i>or</i>. A negative sign exactly preceding
+the predicate means its negation. Variables are numbered from 0 to n-1 (constraints with invalid variable
+numbers, that is, less than zero or greater than n-1, are ignored).
+Two final remarks: each constraint line in the file must begin with the number of
+the variable that it is about (followed by colon), and all the elements of the constraint must be
+local to this variable, that is, predicates must be about the in-degree and incoming
+arcs of that variable.
+
+<p>More details on the command-line options and how to use them are available in this
+<a href="https://sites.ecse.rpi.edu/~cvrl/structlearning/usage.txt">text file</a>.
+
+<h3>Downloading the software</h3>
+
+The software is available free of charge for academic non-commercial use.
+Please fill in the following form with your information. The data will only be used for statistics and
+will not be made publicly available. If you want to use it commercially, please send an email.
+<form name="frm" action="http://www.ecse.rpi.edu/~cvrl/structlearning/download.php" enctype="multipart/form-data" method="post">
+<table border="0">
+<tr>
+  <td width="25%" align="right">Name:</td>
+  <td width="75%"><input type="text" size="50" name="name" maxlen="50" />
+  </td>
+</tr><tr>
+  <td width="25%" align="right">Email:</td>
+  <td width="75%"> <input type="text" size="50" name="email" maxlen="50" />
+  </td>
+</tr><tr>
+  <td width="25%" align="right">Operating System:</td>
+  <td width="75%">
+  <select name="os">
+    <option value="nooption">---</option>
+    <option value="mac32">MacOS 32bits (latest-Jan/2012)</option>
+    <option value="mac64">MacOS 64bits (latest-Jan/2012)</option>
+<option value="linux32">Linux 32bits (latest-Jan/2012)</option>
+<option value="linux64amd">Linux 64bits (latest-Jan/2012)</option>
+<option value="win32.exe">Windows 32bits (latest-Jan/2012)</option>
+<option value="win64.exe">Windows 64bits (latest-Jan/2012)</option>
+<!--
+<option value="exe">Windows 32bits (latest)</option>
+-->
+   <option value="nooption">--- OLD VERSIONS - USE LATEST IF POSSIBLE ---</option>
+    <option value="mac32.may2010">**OLD** MacOS 32bits (May/2010)</option>
+    <option value="mac64.may2010">**OLD** MacOS 64bits (May/2010)</option>
+    <option value="may2010.exe">**OLD** Windows 32bits (May/2010)</option>
+    <option value="linux32.may2010">**OLD** Linux 32bits (May/2010)</option>
+    <option value="linux64amd.may2010">**OLD** Linux 64bits (May/2010)</option>
+    <option value="mac32.jul2009">**OLD** MacOS 32bits (Jul/2009)</option>
+    <option value="mac64.jul2009">**OLD** MacOS 64bits (Jul/2009)</option>
+    <option value="jul2009.exe">**OLD** Windows 32bits (Jul/2009)</option>
+    <option value="linux32.jul2009">**OLD** Linux 32bits (Jul/2009)</option>
+    <option value="linux64amd.jul2009">**OLD** Linux 64bits (Jul/2009)</option>
+  </select>
+</td></tr>
+<tr>
+<td width="25%" align="right">Agree to receive updates about this code?</td>
+  <td width="75%">
+<input type="checkbox" name="updates" value="yes" />
+</td>
+</tr>
+
+<tr>
+<td width="25%" align="right">
+<input type="button" name="Submit" value="Send" onClick="enviar()" />
+</td>
+  <td width="75%">
+<input type="reset" name="Submit2" value="Clear" />
+  </td></tr>
+</table>
+</form>
+	    
+<hr>
+<!-- hhmts start -->
+Last modified: May, 2010
+<!-- hhmts end -->
+</body> </html>
